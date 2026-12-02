@@ -1,0 +1,23 @@
+{
+  "PlugIn": "Temu",
+  "Version": 1,
+  "Delimiter": ",",
+  "DataHeaderLine": 1,
+  "DataStartLine": 1,
+  "TransactionID": 2,
+  "TransactionID2": -1,
+  "OrderNumber": 2,
+  "TransactionDate": 0,
+  "TypeString1": 1,
+  "TypeString2": -1,
+  "TypeString3": -1,
+  "Amount": 4,
+  "Amount1": 5,
+  "Amount2": 6,
+  "Amount3": -1,
+  "Amount4": -1,
+  "Amount5": -1,
+  "Currencycode": 7,
+  "User": -1,
+  "Description": 3
+}
