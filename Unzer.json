@@ -1,6 +1,6 @@
 {
   "PlugIn": "Unzer",
-  "Version": 1,
+  "Version": 3,
   "Delimiter": ";",
   "DataHeaderLine": 1,
   "DataStartLine": 1,
