@@ -1,0 +1,23 @@
+{
+  "PlugIn": "PayPal2",
+  "Version": "1",
+  "DataHeaderLine": 0,
+  "DataStartLine": 1,
+  "Delimiter": ",",
+  "TransactionID": 14,
+  "TransactionID2": 13,
+  "OrderNumber": -1,
+  "TransactionDate": 0,
+  "TypeString1": 4,
+  "TypeString2": 13,
+  "TypeString3": 10,
+  "Amount": 7,
+  "Amount1": 8,
+  "Amount2": 9,
+  "Amount3": -1,
+  "Amount4": -1,
+  "Amount5": -1,
+  "User": -1,
+  "Description": 4,
+  "Currencycode": 6
+}
