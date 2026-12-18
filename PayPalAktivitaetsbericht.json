@@ -1,11 +1,12 @@
 {
   "PlugIn": "PayPalAktivitaetsbericht",
-  "Version": "1",
+  "Version": "2",
   "DataHeaderLine": 0,
   "DataStartLine": 1,
   "Delimiter": ",",
   "TransactionID": 14,
   "TransactionID2": 13,
+  "Status": 5,
   "OrderNumber": -1,
   "TransactionDate": 0,
   "TypeString1": 4,
